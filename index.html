@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>S1 合同审查六步法互动课件</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="course-id">
+          <span class="eyebrow">合同审查六步法 · S1</span>
+          <h1>看懂交易</h1>
+        </div>
+        <div class="progress-wrap" aria-label="学习进度">
+          <div class="progress-label">
+            <span id="slideCounter">1 / 12</span>
+            <span id="slideStatus">未完成</span>
+          </div>
+          <div class="progress-track">
+            <span id="deckProgress"></span>
+          </div>
+        </div>
+        <nav class="top-actions" aria-label="课件控制">
+          <button id="prevBtn" type="button" class="icon-btn" aria-label="上一页" title="上一页">‹</button>
+          <button id="nextBtn" type="button" class="icon-btn" aria-label="下一页" title="下一页">›</button>
+          <button id="autoBtn" type="button" class="tool-btn">自动播放</button>
+          <button id="speakBtn" type="button" class="tool-btn">朗读本页</button>
+          <button id="exportBtn" type="button" class="tool-btn">导出记录</button>
+        </nav>
+      </header>
+
+      <main class="lesson-layout">
+        <section class="slide-panel" aria-live="polite">
+          <div class="slide-meta">
+            <span id="slideKicker">第 1 页</span>
+            <span id="timeHint">建议 3 分钟</span>
+          </div>
+          <h2 id="slideTitle"></h2>
+          <p id="slideLead" class="slide-lead"></p>
+          <div id="visualZone" class="visual-zone"></div>
+          <div id="teachingPoints" class="teaching-points"></div>
+        </section>
+
+        <aside class="task-panel">
+          <div class="task-head">
+            <span>本页任务</span>
+            <strong id="taskType">判断</strong>
+          </div>
+          <div id="taskBody" class="task-body"></div>
+          <div id="feedback" class="feedback" role="status"></div>
+        </aside>
+      </main>
+
+      <footer class="filmstrip" id="filmstrip" aria-label="页码导航"></footer>
+    </div>
+
+    <div class="start-layer" id="startLayer">
+      <div class="start-panel">
+        <span class="eyebrow">S1 互动学习原型</span>
+        <h2>先固定审查立场，再进入条款修改</h2>
+        <p>
+          本节会带你完成三个产出：审查立场表、交易关系图、追问清单。
+          开始后可自动播放，并可逐页朗读。
+        </p>
+        <div class="start-actions">
+          <button id="startAutoBtn" type="button" class="primary-btn">开始并自动播放</button>
+          <button id="startManualBtn" type="button" class="secondary-btn">手动学习</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
